@@ -65,3 +65,17 @@ FALLBACK_REQUIRES_EXPLICIT_RECOVERY_GATES_AND_OWNER_AUTHORIZATION=TRUE
 PFS_LOCAL_LIVE_AUTHORITY=ONLY_WHEN_NATIVE_PFS_OWNERSHIP_VERIFIED
 LOCAL_SYSTEM_ZIP=ARTIFACT_NOT_IMPLICIT_LIVE_INSTANCE
 For an external system: resolve its true current authority (Repo or Drive) first; separately verify its own first-party backup, then record a PFS-independent backup only with suitable scope, consent and direct readback. Never confuse PFS's own GitHub authority with authority over the external system.
+
+## MAIN BRAIN child source preservation — 2026-12-03
+CLEARCODE_FIRST=TRUE
+NEWER_VALID_EVOLUTION_WINS=TRUE
+NEWER_TARGET_TRANSPORT=SKIP
+IDENTICAL_TARGET_TRANSPORT=SKIP
+DOWNGRADE=FORBIDDEN
+VERSION_MIXING=FORBIDDEN
+BLIND_OVERWRITE=FORBIDDEN
+ZIP_ONLY_STORAGE_FOR_MAIN_BRAIN_SOURCE_MIRROR=FORBIDDEN
+ORIGINAL_TREE_PRESERVATION=REQUIRED
+ORIGINAL_BINARY_PARITY=REQUIRED
+PUBLICATION_PRIVACY_GATE=REQUIRED
+For authorized MAIN BRAIN child source mirrors, preserve original extracted source trees and original binary assets; archives remain recovery evidence and do not replace the source mirror. Compare identity, native lineage, version and verified source/target content before transport. Preserve newer valid or identical target content; add missing files only when their compatibility with the target version is established. Conflicts or unverified lineage require HOLD. External live authority, existing artifact classifications, publication consent and private-data restrictions remain unchanged. A source mirror is not a runtime acceptance or authority transfer. Record partial coverage honestly; archive extraction, CRC, SHA-256, file parity and runtime acceptance are distinct evidence gates.
