@@ -1,0 +1,28 @@
+{
+  "schema": "666PFS_MP3MANAGER_45001_UPDATE_INTAKE_V1",
+  "purpose": "review_only",
+  "state": "PENDING_PFS_CHILD_UPDATE_GOVERNANCE",
+  "registered_child_id": "MP3MANAGER-45001",
+  "registered_system_id": "666PFS-MP3MANAGER-001",
+  "classification": "SYSTEM_ARTIFACT_CHILD",
+  "previous_pfs_version": "2.32",
+  "candidate_version": "2.40.1",
+  "base_main_sha": "2f0157f1c09872a3e93db1be39eceef650d41ce5",
+  "files": [
+    {
+      "filename": "LYVRA_MP3_MANAGER_v2_40_1_ELECTRON_C02_ID3_PARITY_SOURCE.zip",
+      "sha256": "e0c415e253e37362673efc338546f45d401b94c2ee0cf9110a418ff7c1a33b43",
+      "size_bytes": null,
+      "zip_entries": null,
+      "crc": "PENDING_ARCHIVE_NOT_AVAILABLE",
+      "provenance": "pinned in PROJECTS/LYVRA_MP3_COMMAND_CENTER/tools/import_sources.py"
+    }
+  ],
+  "previous_recovery_commit": "638825f98bf3230d90218770cd634190f0edfdff",
+  "previous_recovery_blob": "ae49001dfe4bc28c504c4ab57a0ef813059d7fa4",
+  "adapter_constraint": "Working project expects imports/mp3/ELECTRON_CANDIDATE/engine_bridge.py; the 2.32 archive ships only MP3_Manager.pyw (Tkinter GUI) with no JSON-lines bridge",
+  "no_main_write": true,
+  "no_pointer_write": true,
+  "no_foreign_write": true,
+  "notice": "Candidate intake only. No artifact, git blob, size or entry count is in the registry because the archive is not present in the registry or on the audit host. Promotion requires the archive, its git blob and a Windows readback receipt; the current pointer and CURRENT_STATE are intentionally not modified."
+}
